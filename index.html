@@ -99,7 +99,7 @@
     <!-- ============================== DEUTSCH ============================== -->
     <section lang="de">
       <h2>Datenschutzerklärung</h2>
-      <p class="muted">Stand: 13. November 2026</p>
+      <p class="muted">Stand: 19. Dezember 2026</p>
 
       <h3>1. Überblick</h3>
       <p>
@@ -132,6 +132,13 @@
         <li><strong>Sichtbarkeit für Mitspieler:</strong> Dein Spitzname ist für alle im selben
           Spielraum sichtbar. Als angemeldeter Nutzer sind zusätzlich dein Profilbild und dein
           Eintrag in der Bestenliste für andere angemeldete Nutzer sichtbar.</li>
+        <li><strong>Nutzungsstatistik (abschaltbar):</strong> Um zu verstehen, wie die App genutzt wird, erzeugt
+          die App bei der ersten Nutzung eine zufällige Kennung (Install-ID). Mit dieser Kennung übermitteln wir pro
+          Nutzung den Zeitpunkt, die Dauer, die Plattform (iOS/Android), die App-Version, die App-Sprache und ob du
+          angemeldet bist; außerdem zählt der Spielserver, an welchem Tag mit dieser Kennung ein Spiel gestartet wurde.
+          Die Kennung wird <strong>nicht mit deinem Konto verknüpft</strong>, enthält keine Geräte- oder Werbe-ID und
+          wird nicht an Dritte weitergegeben. Du kannst die Übermittlung jederzeit unter „Nutzungsstatistik senden“
+          (Profil bzw. Anmelde-Bildschirm) abschalten; dabei wird die Kennung auf deinem Gerät gelöscht.</li>
         <li><strong>Server-Logs:</strong> Beim Verbinden verarbeitet unser Spielserver technische Daten
           wie deine IP-Adresse und Zeitstempel, um die App bereitzustellen und Missbrauch abzuwehren.
           </li>
@@ -150,6 +157,7 @@
         <li>Führen von Spielstatistiken und einer öffentlichen Bestenliste für angemeldete Nutzer (Art. 6 Abs. 1 lit. b DSGVO).</li>
         <li>Sicherheit und Missbrauchsabwehr, z. B. Begrenzung der Upload-Häufigkeit anhand der IP-Adresse (Art. 6 Abs. 1 lit. f DSGVO - berechtigtes Interesse).</li>
         <li>Fehler- und Absturzüberwachung zur Gewährleistung der Stabilität und Sicherheit der App (Art. 6 Abs. 1 lit. f DSGVO - berechtigtes Interesse).</li>
+        <li>Pseudonyme Nutzungsstatistik zur Verbesserung der App (z. B. Anzahl aktiver Nutzer und Spiele pro Tag, Nutzungsdauer) (Art. 6 Abs. 1 lit. f DSGVO - berechtigtes Interesse; jederzeit in der App abschaltbar).</li>
       </ul>
 
       <h3>4. Wichtiger Hinweis zu Fotos von Personen</h3>
@@ -180,6 +188,8 @@
           begrenzte Zeit (in der Regel bis zu 90 Tage) gespeichert und danach automatisch gelöscht.</li>
         <li><strong>Versandprotokolle der Konto-E-Mails:</strong> werden bei unserem E-Mail-Versanddienstleister
           nur für eine begrenzte Zeit zur Zustellung und Fehlersuche gespeichert und danach automatisch gelöscht.</li>
+        <li><strong>Nutzungsstatistik:</strong> Einzeldaten mit Install-ID werden nach <strong>90 Tagen</strong>
+          gelöscht; danach bleiben nur zusammengefasste Tageswerte ohne Kennung (z. B. „120 aktive Nutzer an einem Tag“).</li>
         <li><strong>Konto-Daten, Profilbild und Statistiken:</strong> bis du dein Konto löschst.</li>
       </ul>
 
@@ -243,7 +253,7 @@
     <!-- ============================== ENGLISH ============================== -->
     <section lang="en" class="show">
       <h2>Privacy Policy</h2>
-      <p class="muted">Last updated: 13 November 2026</p>
+      <p class="muted">Last updated: 19 December 2026</p>
 
       <h3>1. Overview</h3>
       <p>
@@ -274,6 +284,13 @@
         <li><strong>Visibility to other players:</strong> your nickname is visible to everyone in the
           same game room. If you are signed in, your profile picture and your leaderboard entry are
           also visible to other signed-in users.</li>
+        <li><strong>Usage statistics (can be turned off):</strong> To understand how the app is used, the app
+          creates a random identifier (install ID) when you first use it. With this identifier we transmit, for each
+          use, the time, the duration, the platform (iOS/Android), the app version, the app language and whether you
+          are signed in; the game server also records on which day a game was started with this identifier. The
+          identifier is <strong>not linked to your account</strong>, contains no device or advertising ID and is not
+          shared with third parties. You can turn this off at any time under “Send usage statistics” (profile or
+          sign-in screen); the identifier is then deleted from your device.</li>
         <li><strong>Server logs:</strong> when connecting, our game server processes technical data such as
           your IP address and timestamps to provide the app and prevent abuse.</li>
         <li><strong>Error and crash reports:</strong> if a technical error occurs, we transmit technical
@@ -291,6 +308,7 @@
         <li>Keeping game statistics and a public leaderboard for signed-in users (Art. 6(1)(b) GDPR).</li>
         <li>Security and abuse prevention, e.g. limiting upload frequency based on IP address (Art. 6(1)(f) GDPR - legitimate interest).</li>
         <li>Error and crash monitoring to ensure the stability and security of the app (Art. 6(1)(f) GDPR - legitimate interest).</li>
+        <li>Pseudonymous usage statistics to improve the app (e.g. number of active users and games per day, usage duration) (Art. 6(1)(f) GDPR - legitimate interest; can be turned off in the app at any time).</li>
       </ul>
 
       <h3>4. Important note about photos of people</h3>
@@ -319,6 +337,8 @@
           period (typically up to 90 days) and then deleted automatically.</li>
         <li><strong>Account email delivery logs:</strong> retained by our email delivery provider only for a
           limited period for delivery and troubleshooting, then deleted automatically.</li>
+        <li><strong>Usage statistics:</strong> individual records with the install ID are deleted after
+          <strong>90 days</strong>; afterwards only aggregated daily figures without any identifier remain.</li>
         <li><strong>Account data, profile picture and statistics:</strong> until you delete your account.</li>
       </ul>
 
@@ -447,7 +467,9 @@
     if (hash) lang = hash[1];
     show(lang);
     // Die Anker entstehen erst per Script → nach dem Aufbau selbst hinspringen.
-    if (hash) { var target = document.getElementById(location.hash.slice(1)); if (target) target.scrollIntoView(); }
+    // #impressum (Footer der Landingpage) → Abschnitt „Verantwortlicher" in der gewählten Sprache.
+    var anchor = location.hash === '#impressum' ? lang + '-10' : hash ? location.hash.slice(1) : null;
+    if (anchor) { var target = document.getElementById(anchor); if (target) target.scrollIntoView(); }
 
     // Postanschrift + E-Mail stehen nur kodiert im Quelltext (Base64, umgedreht) und werden
     // erst im Browser lesbar. Crawler ohne JavaScript sehen keinen Klartext.
