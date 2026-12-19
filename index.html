@@ -467,9 +467,7 @@
     if (hash) lang = hash[1];
     show(lang);
     // Die Anker entstehen erst per Script → nach dem Aufbau selbst hinspringen.
-    // #impressum (Footer der Landingpage) → Abschnitt „Verantwortlicher" in der gewählten Sprache.
-    var anchor = location.hash === '#impressum' ? lang + '-10' : hash ? location.hash.slice(1) : null;
-    if (anchor) { var target = document.getElementById(anchor); if (target) target.scrollIntoView(); }
+    if (hash) { var target = document.getElementById(location.hash.slice(1)); if (target) target.scrollIntoView(); }
 
     // Postanschrift + E-Mail stehen nur kodiert im Quelltext (Base64, umgedreht) und werden
     // erst im Browser lesbar. Crawler ohne JavaScript sehen keinen Klartext.
@@ -488,6 +486,16 @@
       a.setAttribute('href', 'mailto:' + addr);
       a.textContent = addr;
     });
+
+    // #impressum (Footer der Landingpage) → ganz nach unten zum Abschnitt „Verantwortlicher".
+    // Erst nach dem Einfügen von Adresse/E-Mail und noch einmal nach dem Laden der Schriften
+    // (beides ändert die Seitenhöhe).
+    if (location.hash === '#impressum') {
+      var toBottom = function () { window.scrollTo(0, document.documentElement.scrollHeight); };
+      toBottom();
+      window.addEventListener('load', toBottom);
+      if (document.fonts) document.fonts.ready.then(toBottom);
+    }
   </script>
 </body>
 </html>
